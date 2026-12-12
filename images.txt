@@ -1,3 +1,4 @@
+golang:alpine3.25
 gitlab/gitlab-ce:17.1.2-ce.0
 gitlab/gitlab-ce:17.3.1-ce.0
 centos:8
